@@ -1,0 +1,68 @@
+# Arquivo .gitignore completo para o projeto H2O Analysis
+
+# 1. Ambientes Virtuais do Python
+# Nunca cometa o ambiente virtual. Ele contém pacotes específicos da sua máquina e pode ser muito grande.
+# A lista de pacotes está no requirements.txt, que é o suficiente.
+venv/
+.venv/
+env/
+ENV/
+
+# 2. Arquivos Sensíveis e de Configuração Local
+# ESSENCIAL: Nunca cometa suas senhas, chaves de API ou segredos.
+# O arquivo .env contém a senha do banco de dados.
+.env
+.env.*
+
+# 3. Caches e Artefatos do Python
+# Arquivos de bytecode e caches gerados pelo interpretador Python.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 4. Dados do Docker
+# A pasta que criamos para persistir os dados do banco de dados.
+# NUNCA cometa os dados brutos do seu banco de dados.
+postgres_data/
+
+# 5. Configurações de IDEs e Editores
+# Evita conflitos de configuração de editor entre desenvolvedores.
+.idea/ # Para PyCharm
+.vscode/ # Para Visual Studio Code
+*.sublime-project
+*.sublime-workspace
+
+# 6. Relatórios de Testes e Cobertura
+# Arquivos gerados por ferramentas de teste e análise de cobertura de código.
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# 7. Artefatos de Build e Distribuição
+# Pastas e arquivos gerados ao empacotar um projeto Python.
+build/
+dist/
+*.egg-info/
+*.egg
+
+# 8. Arquivos de Sistema Operacional
+# Arquivos de metadados gerados por diferentes sistemas operacionais.
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# 9. Logs
+# Arquivos de log da aplicação.
+*.log
+logs/
