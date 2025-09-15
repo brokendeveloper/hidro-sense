@@ -12,7 +12,7 @@ ENV/
 # ESSENCIAL: Nunca cometa suas senhas, chaves de API ou segredos.
 # O arquivo .env contém a senha do banco de dados.
 .env
-.env.*
+
 
 # 3. Caches e Artefatos do Python
 # Arquivos de bytecode e caches gerados pelo interpretador Python.
